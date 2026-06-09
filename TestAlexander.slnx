@@ -1,3 +1,7 @@
 <Solution>
+  <Project Path="Test1Task2/Test1Task2.csproj" />
+  <Project Path="Test1Task3/Test1Task3.csproj" />
+  <Project Path="Test1Task4/Test1Task4.csproj" />
+  <Project Path="Test1Task5/Test1Task5.csproj" />
   <Project Path="TestAlexander/TestAlexander.csproj" />
 </Solution>
